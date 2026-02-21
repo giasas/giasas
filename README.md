@@ -1,4 +1,7 @@
+<br/><div align="center"> <img src="https://github.com/giasas.png" width="150" height="150" alt="Angelos Avatar" style="border-radius:50%;" /> </div><br/>
+
 # Hi there, I'm Angelos Sfakianakis 👋
+
 
 **AI Systems Builder | Software Engineer | Data Architect**
 
