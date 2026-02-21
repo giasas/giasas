@@ -17,10 +17,13 @@ I believe that AI is the ultimate amplifier for good software engineering.
 - **Frontend & Frameworks:** Next.js, React, Electron.
 - **Data & Ops:** PostgreSQL, Supabase, Complex Data Migrations, GitHub Actions, Vercel.
 
-### 🚀 Highlighted Projects
+### 🚀 Highlighted & Enterprise Projects
 * 🏛️ **POLIS:** A full-stack AI-powered management system (Next.js, TypeScript, Supabase). Features dynamic AI Agents, complex vector database schemas, and state-aware prompt pipelines.
 * 🔄 **Optimized DB Migration Engine:** Python-based engine designed to process, clean, and merge massive datasets with high performance, preparing document stores for retrieval systems.
 * 🧠 **Enterprise Context Extraction Engine:** Scripts built to parse PDFs, handle automated formatting, and extract structured context to feed into data pipelines and generative models.
+* ☁️ **Cloud Payment & Integration Bridge:** Architected robust middleware (TypeScript) connecting standalone physical kiosks to central payment processing services, ensuring secure, low-latency transactions and data synchronization in a distributed environment (Private/Enterprise).
+* 🏢 **Enterprise Financial & Facility Management Dashboard:** Built a comprehensive web application (TypeScript/React) handling complex billing, contracts, and facilities management with high-volume invoicing capabilities (Private/Enterprise).
+* 🧪 **Medical Reagent & Inventory Management System:** Developed an end-to-end web application (JavaScript/Node.js) handling complex laboratory business logic, dynamic inventory tracking, and supply chain reporting (Private/Enterprise).
 * 🎙️ **Local ML Inference Tools:** Developed offline speech-to-text applications relying on local ML models (Vosk), demonstrating strict latency management and system-level integrations independent of cloud APIs.
 
 📫 **Let's connect:** [Find me on LinkedIn](https://linkedin.com/in/angelossfakianakis)
